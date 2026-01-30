@@ -1,4 +1,4 @@
-# Ambiente Ubuntu js
+# Ambiente Dev no Ubuntu
 ### Comandos para configurar um ambiente de desenvolvimento
 
 #### Executar comandos a seguir para atualizar os pacotes
