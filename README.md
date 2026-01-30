@@ -60,5 +60,9 @@ https://github.com/zsh-users/zsh-syntax-highlighting
 
     git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
 
+#### Instalar o Zsh Completions
+
+    git clone https://github.com/zsh-users/zsh-completions.git
+
 #### Mudar plugins
-plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
+plugins=(git zsh-autosuggestions zsh-syntax-highlighting zsh-completions)
