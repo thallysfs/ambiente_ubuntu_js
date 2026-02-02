@@ -67,6 +67,16 @@ https://github.com/zsh-users/zsh-syntax-highlighting
 #### Mudar plugins
 plugins=(git zsh-autosuggestions zsh-syntax-highlighting zsh-completions)
 
+#### Ajustar zshrc
+Abra o arquivo: **nano ~/.zshrc**
+Vá até a última linha e cole:
+```bash
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # Carrega o nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # Carrega o nvm bash_completion
+```
+Obs.: Após salvar, feche o terminal e abra novamente
+
 #### Instalar Docker
 
 Set up Docker's `apt` repository.
